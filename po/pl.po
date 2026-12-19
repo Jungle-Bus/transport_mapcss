@@ -6,17 +6,17 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-07-30 13:02+0000\n"
-"Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-20 15:51+0000\n"
+"Last-Translator: maro21 <maro-21@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/jungle-bus/"
 "transport_mapcss-validation-ruleset/pl/>\n"
 "Language: pl\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && ("
-"n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
+"(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../transport.validator.mapcss:15
 msgid "Uncompromising validation of transit data"
@@ -160,7 +160,7 @@ msgstr "Sprawdź znacznik colour"
 
 #: ../transport.validator.mapcss:218
 msgid "The colour code should start with '#' followed by 3 or 6 digits"
-msgstr "Kod koloru powinien zaczynać się od \"#\" i mieć 3 lub 6 cyfr"
+msgstr "Kod koloru powinien zaczynać się od „#” i mieć 3 lub 6 cyfr"
 
 #: ../transport.validator.mapcss:226
 msgid "The color of the public transport line should be in a colour tag"
@@ -182,7 +182,7 @@ msgstr ""
 
 #: ../transport.validator.mapcss:393
 msgid "Missing interval tag to specify the main interval"
-msgstr "Brak znacznika \"interval\". Określ podstawowy przedział"
+msgstr "Brak znacznika „interval”. Określ podstawowy przedział"
 
 #: ../transport.validator.mapcss:399
 msgid "Missing opening_hours tag"
@@ -195,11 +195,11 @@ msgstr "Brak nazwy przystanku"
 #: ../transport.validator.mapcss:240
 msgid "Check the operator tag : this operator does not exist, it may be a typo"
 msgstr ""
-"Sprawdź znacznik \"operator\": ten zarządca nie istnieje, może to literówka"
+"Sprawdź znacznik „operator”: ten zarządca nie istnieje, może to literówka"
 
 #: ../transport.validator.mapcss:246
 msgid "Check the network tag : this network does not exist, it may be a typo"
-msgstr "Sprawdź tag \"network\": ta sieć nie istnieje, może to literówka"
+msgstr "Sprawdź tag „network”: ta sieć nie istnieje, może to literówka"
 
 #: ../transport.validator.mapcss:263
 msgid ""
